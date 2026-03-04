@@ -1,0 +1,9 @@
+SKU,product_name,stock_mumbai,stock_delhi,stock_bangalore,reorder_point,unit_cost_inr,category,supplier
+SKU-4521,iPhone 15 Case,100,15,200,50,450,Accessories,Supplier-A
+SKU-1122,Samsung Galaxy S24,10,5,8,20,65000,Smartphones,Supplier-B
+SKU-9988,Sony WH-1000XM5,50,50,50,30,22000,Audio,Supplier-C
+SKU-3344,Nike Air Jordan,5,2,1,10,12000,Footwear,Supplier-D
+SKU-5566,Apple Watch Series 9,30,18,25,25,35000,Wearables,Supplier-A
+SKU-7788,Oneplus 12 Pro,12,8,20,15,54000,Smartphones,Supplier-E
+SKU-2233,Boat Rockerz 450,200,180,220,100,1500,Audio,Supplier-F
+SKU-6655,Levi's 501 Jeans,80,60,90,40,3500,Apparel,Supplier-G
